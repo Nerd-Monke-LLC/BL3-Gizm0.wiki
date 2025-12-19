@@ -3,4 +3,4 @@ This page will cover the setup of the development environment for the ESP32 and 
 
 # Build tools
 
-# First Test Project (Blinky LED)
+# Initial Project (Blinky LED)
