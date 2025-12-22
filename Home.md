@@ -46,13 +46,20 @@ This kit features the [ESP32-WROVER-E](https://documentation.espressif.com/esp32
 
 This seems to be a clone of [Expreessif's esp32-devkitc devkit](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html)
 
-## (WIP) IDE
+## (WIP) Development Environment
+
+
+
+
+## (WIP) Security Concerns
 
 ## (WIP) Links
 * [Freenove Github](https://github.com/Freenove)
 * [Freenove FNK0046 Tutorial](https://docs.freenove.com/projects/fnk0046/en/latest/)
 * [Freenove Github Super Starter Kit Files](https://github.com/Freenove/Freenove_Super_Starter_Kit_for_ESP32)
 * [Espressif Github](https://github.com/espressif)
+* [Espressif WROVER Docs](https://www.espressif.com/en/support/documents/technical-documents?keys=&field_type_tid%5B%5D=681)
+
 
 
 
