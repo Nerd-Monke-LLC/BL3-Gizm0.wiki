@@ -59,6 +59,12 @@ This seems to be a clone of [Expreessif's esp32-devkitc devkit](https://docs.esp
 * [Freenove Github Super Starter Kit Files](https://github.com/Freenove/Freenove_Super_Starter_Kit_for_ESP32)
 * [Espressif Github](https://github.com/espressif)
 * [Espressif WROVER Docs](https://www.espressif.com/en/support/documents/technical-documents?keys=&field_type_tid%5B%5D=681)
+    * [WROVER Datasheet](https://documentation.espressif.com/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf)
+* [Espressif ESP32 Docs](https://www.espressif.com/en/support/documents/technical-documents?keys=&field_type_tid%5B%5D=492)
+    * [ESP32 Datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf)
+    * [ESP32 Technical Reference Manual](https://documentation.espressif.com/esp32_technical_reference_manual_en.pd) 
+* [Espressif IDF Getting Started](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html)
+* [Espressif Dev Kit Getting Started](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
 
 
 
