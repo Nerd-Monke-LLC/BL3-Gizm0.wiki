@@ -86,7 +86,7 @@ Cons:
 * Personally, have not seen the Arduino IDE in a professional setting. 
 
 
-## (WIP) Security Concerns
+## Security Concerns
 
 ### [CVE-2024-42483](https://nvd.nist.gov/vuln/detail/CVE-2024-42483)
 A vulnerability in the ESP-NOW wifi stack possibly allowed attackers to execute "replay attacks". Espressif has addressed the flaw and updated the ESP-NOW stack to close the vulnerability.
