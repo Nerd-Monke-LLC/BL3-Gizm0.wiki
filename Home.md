@@ -47,8 +47,43 @@ This kit features the [ESP32-WROVER-E](https://documentation.espressif.com/esp32
 This seems to be a clone of [Expreessif's esp32-devkitc devkit](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html)
 
 ## (WIP) Development Environment
+From investigation, there are several methods for setting a valid development environment for the ESP32
 
+### 1) [The Espressif IDE Plugin](https://docs.espressif.com/projects/espressif-ide/en/latest/downloads.html)
+The Expressif IDE is a fork of Eclipse built specifically for Expressif Products. 
 
+Pros:
+* Specifically built for Espressif products and is the most streamlined method for building projects for the ESP32 as recommended by manufacture.
+* Build tools and Toolchain included in IDE
+
+Cons:
+* Forked eclipse versions for MCU manufactures are updated much less frequently and sometimes must live with bugs
+* Sometimes more awkward to use than other mainline 'general' environments like Eclipse or VSCode. 
+    * This is sometimes down to the induvial user and preference. 
+
+### 2) [The Espressif IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html)
+The Espressif IoT Development Framework (ESP-IDF) plugin is a set of APIs for the ESP32 and scripts to operate the tools chain. While the ESP-IDF is used in the ESP-IDE, it can also be used independently. As noted in the [IDF Getting Started Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html), the plugin can be used with [Eclipse](https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md) and as a [VSCode extension](https://github.com/espressif/vscode-esp-idf-extension/blob/master/README.md)
+
+Pros:
+* Portability allows user to operate in pretty much any environment they prefer.
+* The standalone build and flashing scripts are well maintained and have large community approval.
+
+Cons:
+* User must setup their own toolchain and build tools.
+
+![block diagram](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/_images/what-you-need.png)
+
+### 3) [Arduino IDE]( https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html#programming)
+A large amount of the hobbyist market uses the Arduino IDE with a lot of success.
+
+Pros:
+* Most streamlined method of getting straight into building a project
+* WIDE community support for various examples and projects.
+    * Freenove's examples use Arduino IDE and language for their tutorial.
+
+Cons:
+* Abstraction of HAL hides a lot of setup of the ESP32
+* Personally, have not seen the Arduino IDE in a professional setting. 
 
 
 ## (WIP) Security Concerns
@@ -65,6 +100,7 @@ This seems to be a clone of [Expreessif's esp32-devkitc devkit](https://docs.esp
     * [ESP32 Technical Reference Manual](https://documentation.espressif.com/esp32_technical_reference_manual_en.pd) 
 * [Espressif IDF Getting Started](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html)
 * [Espressif Dev Kit Getting Started](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
+* [Espressif IDE Guide](https://docs.espressif.com/projects/espressif-ide/en/latest/downloads.html)
 
 
 
