@@ -101,8 +101,6 @@ Tarlogic and other outlets have since updated their reports to replace 'backdoor
 ### General "Backdoors"
 As Espressif is a Chinese company, they are subject to the speculation of inserting possible backdoors into their chipsets, IDE and tools. As of writing, there seems to be no confirmed evidence of this. Again, it is up to the user to investigate this for themselves. 
 
-https://www.nozominetworks.com/blog/flaws-in-espressif-esp-now-allow-attackers-to-replay-communications
-
 ## Reference Links
 * [Freenove Github](https://github.com/Freenove)
 * [Freenove FNK0046 Tutorial](https://docs.freenove.com/projects/fnk0046/en/latest/)
