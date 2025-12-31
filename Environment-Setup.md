@@ -22,7 +22,7 @@ Following initial guide listed [here](https://docs.espressif.com/projects/espres
 https://docs.espressif.com/projects/espressif-ide/en/latest/startproject.html
 
 # Debugging 
-It was found that the Freenove carrier board does not have jtag connected for 
+It was found that the Freenove carrier board does not have jtag connected like the standard Dev Kits Espressif supplies. However, an external JTAG debugger can be connected via [Espressif's ESP-Prog board](https://www.amazon.com/dp/B08P3NM4QS?psc=1&smid=A3A5YFXZD4V4FI&ref_=chk_typ_imgToDp). More detailed information can be found in the foot notes below [^2]
 
 # Troubleshooting:
 [^1]: Issues with debugging config:  
@@ -37,6 +37,10 @@ It was found that the Freenove carrier board does not have jtag connected for
 
 [^2]: Debugging via Jtag
 * https://git-scm.com/install/windows  
+* https://www.reddit.com/r/esp32/comments/1cbuugf/issue_with_esp32s3_and_jtag_debugging_in_vs_code/
+* https://www.youtube.com/watch?v=uq93H7T7cOQ
+* https://docs.espressif.com/projects/esp-iot-solution/en/latest/hw-reference/ESP-Prog_guide.html
+
 * https://www.python.org/
 * https://github.com/espressif/openocd-esp32/wiki/Troubleshooting-FAQ
 * C:\esp\v5.5.1\esp-idf\tools\tools.json
