@@ -1,5 +1,5 @@
 This page will cover the setup of the development environment for the ESP32 and a setup of the initial project. For now, setup will involve the ESP-IDE.
-# IDE install
+# IDE Install
 In this setup, we are going to make use of the manufacturer provided IDE - ESP-IDE. Instructions are found [here for the Espressif-IDE.](https://docs.espressif.com/projects/espressif-ide/en/latest/)
 
 It is highly recommended to review the whole procedure first and specifically review the [prerequisites](https://docs.espressif.com/projects/espressif-ide/en/latest/prerequisites.html)
@@ -71,10 +71,7 @@ The Hello World example also has serial debugging via the USB-Serial connection 
 <img width="586" height="375" alt="image" src="https://github.com/user-attachments/assets/2ebead43-7cbb-48b0-9857-090524229a5a" />  
 
 
-
-
-
-#Other links:
+# Other links:
 * https://www.python.org/
 * https://git-scm.com/install/windows  
 * C:\esp\v5.5.1\esp-idf\tools\tools.json
