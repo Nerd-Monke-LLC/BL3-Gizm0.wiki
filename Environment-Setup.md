@@ -18,9 +18,6 @@ Freenove's specific carrier board uses the CH340 as their USB-Serial chip and dr
 # Initial Project (Hello World)
 Following initial guide listed [here](https://docs.espressif.com/projects/espressif-ide/en/latest/startproject.html)
 
-
-https://docs.espressif.com/projects/espressif-ide/en/latest/startproject.html
-
 # Debugging 
 It was found that the Freenove carrier board does not have jtag connected like the standard Dev Kits Espressif supplies. However, an external JTAG debugger can be connected via [Espressif's ESP-Prog board](https://www.amazon.com/dp/B08P3NM4QS?psc=1&smid=A3A5YFXZD4V4FI&ref_=chk_typ_imgToDp). More detailed information can be found in the below links:
 
