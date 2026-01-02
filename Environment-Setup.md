@@ -15,7 +15,7 @@ The [setup instructions for the IDE](https://docs.espressif.com/projects/espress
 Freenove's specific carrier board uses the CH340 as their USB-Serial chip and driver installation can be found [here](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html#ch340-importance)
 
 
-# Initial Project (Hello World)
+# Test Project (Hello World)
 Following initial guide listed [here](https://docs.espressif.com/projects/espressif-ide/en/latest/startproject.html)
 
 # Debugging 
@@ -69,6 +69,9 @@ The Hello World example also has serial debugging via the USB-Serial connection 
 <img width="635" height="59" alt="image" src="https://github.com/user-attachments/assets/2cc7650c-6638-44d4-843a-6b2995efdcae" />  
 <img width="309" height="308" alt="image" src="https://github.com/user-attachments/assets/9ee836ef-68f6-402f-a223-7bb055520e78" />  
 <img width="586" height="375" alt="image" src="https://github.com/user-attachments/assets/2ebead43-7cbb-48b0-9857-090524229a5a" />  
+
+# Initial Project: 
+
 
 
 # Other links:
