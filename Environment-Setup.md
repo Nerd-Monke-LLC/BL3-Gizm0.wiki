@@ -22,25 +22,62 @@ Following initial guide listed [here](https://docs.espressif.com/projects/espres
 https://docs.espressif.com/projects/espressif-ide/en/latest/startproject.html
 
 # Debugging 
-It was found that the Freenove carrier board does not have jtag connected like the standard Dev Kits Espressif supplies. However, an external JTAG debugger can be connected via [Espressif's ESP-Prog board](https://www.amazon.com/dp/B08P3NM4QS?psc=1&smid=A3A5YFXZD4V4FI&ref_=chk_typ_imgToDp). More detailed information can be found in the foot notes below [^2]
+It was found that the Freenove carrier board does not have jtag connected like the standard Dev Kits Espressif supplies. However, an external JTAG debugger can be connected via [Espressif's ESP-Prog board](https://www.amazon.com/dp/B08P3NM4QS?psc=1&smid=A3A5YFXZD4V4FI&ref_=chk_typ_imgToDp). More detailed information can be found in the below links:
 
-# Troubleshooting:
-[^1]: Issues with debugging config:  
-> Open On-Chip Debugger v0.12.0-esp32-20251215 (2025-12-15-18:17)   
-> Licensed under GNU GPL v2   
-> For bug reports, read  
-> 	http://openocd.org/doc/doxygen/bugs.html  
-> DEPRECATED! use 'gdb port', not 'gdb_port'   
-> DEPRECATED! use 'telnet port', not 'telnet_port'   
-> DEPRECATED! use 'tcl port' not 'tcl_port'  
-> invalid command name "program_esp_bins"  
+* [Relevant Reddit comments](https://www.reddit.com/r/esp32/comments/1cbuugf/issue_with_esp32s3_and_jtag_debugging_in_vs_code/)
+* [Yuri R ESP32 Debugging Video](https://www.youtube.com/watch?v=uq93H7T7cOQ)
+* [Espressif's ESP-Prog Board Guide](https://docs.espressif.com/projects/esp-iot-solution/en/latest/hw-reference/ESP-Prog_guide.html)
+* [Espressif's JTAG API Guide](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/jtag-debugging/index.html)
+* [Open OpenOCD troubleshooting page](https://github.com/espressif/openocd-esp32/wiki/Troubleshooting-FAQ)
 
-[^2]: Debugging via Jtag
-* https://git-scm.com/install/windows  
-* https://www.reddit.com/r/esp32/comments/1cbuugf/issue_with_esp32s3_and_jtag_debugging_in_vs_code/
-* https://www.youtube.com/watch?v=uq93H7T7cOQ
-* https://docs.espressif.com/projects/esp-iot-solution/en/latest/hw-reference/ESP-Prog_guide.html
+For this setup, we will continue with the Espressif's ESP-PROG external debugger. The following is a block diagram of the ESP-PROG board.
+![](https://docs.espressif.com/projects/esp-iot-solution/en/latest/_images/block.png)
 
+The pins must be wired as so:
+
+| ESP-PROG JTAG Header| FREENOVE Carrier|
+| ----------- | ----------- |
+| 1 (3v3)| N/C|
+| 2 (TMS)| GPIO 14|
+| 3 (GND)| GND|
+| 4 (TCK)| GPIO 13|
+| 5 (N/C)| N/C|
+| 6 (TDO)| GPIO 15|
+| 7 (N/C)| N/C
+| 8 (TDI)| GPIO 12|
+
+*Note*: 
+> We are leaving 3.3v on the ESP-PROG board disconnected due to the FREENOVE carrier board already supplying power via it's own USB port
+
+Wire diagram taken from Yuri R's video:
+<img width="1301" height="627" alt="image" src="https://github.com/user-attachments/assets/515e8265-120e-4998-8d9d-546a6c92de6f" />
+
+Once connected, the drivers must be setup. As stated in Yuri's Video, we must replace the driver via the program [Zadig](https://zadig.akeo.ie/). Using Zadig, search for "Dual RS232-HS (Interface 0)' and replace with WinUSB. 
+
+<img width="782" height="375" alt="image" src="https://github.com/user-attachments/assets/c2e998de-55f7-43c3-a490-e5760f19f604" />
+
+Now inside Espressif-IDE, goto Run->Debug Configurations. Select the 'ESP-iDF GDB Open OCD Debugging -> hello_world debug. Then select close.
+
+Open the Launch target selection menu:
+
+<img width="746" height="38" alt="image" src="https://github.com/user-attachments/assets/f2f5686f-3f4a-47cf-88be-4fbeca67a2d3" />
+
+And Select the ESP32 chip via ESP-PROG
+
+<img width="511" height="459" alt="image" src="https://github.com/user-attachments/assets/b61f2da0-b66f-461f-a01c-17f50af581ca" />
+
+Then Press the debug button and debug session will start. If this is the first time launched, it will ask the user about switching to the debug content, allow it. Once finished, it will halt on the first line, press the play button to start the program.
+
+The Hello World example also has serial debugging via the USB-Serial connection on the FreeNOVE carrier board. If a terminal session is not already open, goto the tool bar and open a terminal:  
+<img width="635" height="59" alt="image" src="https://github.com/user-attachments/assets/2cc7650c-6638-44d4-843a-6b2995efdcae" />  
+<img width="309" height="308" alt="image" src="https://github.com/user-attachments/assets/9ee836ef-68f6-402f-a223-7bb055520e78" />  
+<img width="586" height="375" alt="image" src="https://github.com/user-attachments/assets/2ebead43-7cbb-48b0-9857-090524229a5a" />  
+
+
+
+
+
+#Other links:
 * https://www.python.org/
-* https://github.com/espressif/openocd-esp32/wiki/Troubleshooting-FAQ
+* https://git-scm.com/install/windows  
 * C:\esp\v5.5.1\esp-idf\tools\tools.json
