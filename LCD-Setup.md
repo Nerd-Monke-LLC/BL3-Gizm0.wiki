@@ -24,15 +24,15 @@ While the LCD has the possibility of 8-bit parallel bus, with the use of the PCF
 |PCF8474|P0|P1|P2|P3| |P4|P5|P6|P7|
 |LCD1602|RS|RW|E|LED+| |D4|D5|D6|D7|
 
-## Control Signals
+## Control Signals  
 
-### RS
-Command Or Command signal. 
+### RS  
+Command Or data signal.   
 H: Data Signal, L: Instruction Signal
-### RW
-Read/Write signal
+### RW  
+Read/Write signal  
 H: Read mode, L: Write Mode
-### E
+### E  
 Clock Latch Signal Input
 
 This signal is not well noted within the manual. Howerever, after observing the code, it becomes clearer.
@@ -53,15 +53,21 @@ void lcd_send_cmd (char cmd)
 }
 
 ```
-In the above code snippet, you can see the data payload consist of 4 bytes instead of 2. This is because due to the fact that the 'E' signal is being toggled. Within the LCD, the E signal needs to be triggered from High to low in order for the data to be shifted into memory space. 
+In the above code snippet, you can see the data payload consist of 4 bytes instead of 2. This is due to the fact that the 'E' signal is being toggled. Within the LCD, the E signal needs to be triggered from High to low in order for the data to be shifted into memory space. 
 
 ### LED+
 LED Power enable
 
-
-
 # Hardware Setup
 
+The Freenove example uses pins 13 and 14. However, we are currently connecting the external JTAG debugger to the same pins. So, we are migrating to pins 21 and 22. 
+
+| LCD Signal | ESP Connection |
+| ------------- | ------------- |
+| SCL | GPIO 22 |
+| SDA | GPIO 21 |
+| VCC | +5v |
+| GND | GND |
 
 # 
 
