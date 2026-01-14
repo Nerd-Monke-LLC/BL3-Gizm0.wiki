@@ -12,7 +12,7 @@ So, it was opted instead to go with a driver found produced by [Controllerstech]
 
 # Understanding the LCD1609
 
-A lot of background has already been written by ControllersTech in the [LCD tutorial](https://controllerstech.com/i2c-in-esp32-esp-idf-lcd-1602/), so it is recommended to review it to get a basic understanding of how to interface it.
+A lot of background has already been written by ControllersTech in the [LCD tutorial](https://controllerstech.com/i2c-in-esp32-esp-idf-lcd-1602/), so it is recommended to review it to get a basic understanding of how to interface the LCD.
 
 In order to not just reiterate the same information provided by ControllersTech, the following will just cover information to further clarity points in the tutorial.
 
