@@ -9,12 +9,20 @@ The end product should be a chain of two devices with the intent of sending and 
 
 In the picture above, a cell phone is connected to a ESP32 via Bluetooth. This ESP32 has a peripheral LCD screen and is connected to the internet via wi-fi. The intention being to talk with discord via web hooks. On the other side of the device stack is a secondary EPS32 with identical setup of cellphone over BT and peripheral LCD. 
 
-
-
-The 
-
 # Milestones
+* Basic ESP32 discovery work
+* Hello World with debugger
+* LCD
+* BT to Phone
+* BT to Phone to LCD
+* FREE-RTOS Integration
+* Wi-fi
+* WI-fi discord integration
+* Combine components
 
 # Possible Upgrades
+* Upgrade to better LCD (Possible E-INK)
+* Upgrade to homebuilt android app
 
 # Next steps
+* TBA
