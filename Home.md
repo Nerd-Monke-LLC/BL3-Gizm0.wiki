@@ -8,9 +8,9 @@ There is an increasing amount of industry interest in IoT devices and technology
 
 The ESP32 is a industry and hobbyist focal point for IoT devices.
 
-The ESP32 is produced by [Expressif](https://www.espressif.com/), a semiconductor company based in China. 
+The ESP32 is produced by [Espressif](https://www.espressif.com/), a semiconductor company based in China. 
 
-Expressif has several family's of chips that include:
+Espressif has several family's of chips that include:
 * ESP32
 * ESP32-P
 * ESP32-C
@@ -19,9 +19,9 @@ Expressif has several family's of chips that include:
 
 As this is exploratory research project, the standard **ESP32** is selected
 
-### Expressif Modules 
+### Espressif Modules 
 
-Expressif also offers [Modules](https://www.espressif.com/en/products/modules) that support their SOCs for each of their family lines.
+Espressif also offers [Modules](https://www.espressif.com/en/products/modules) that support their SOCs for each of their family lines.
 
 The advantage of using these modules is that it takes the SoC and places them on a board that provides a variety of supplement features such as:
 * RF Matching Antenna
@@ -30,9 +30,9 @@ The advantage of using these modules is that it takes the SoC and places them on
 * QSPI PSRAM
 * and more
 
-### Expressif Devkits
+### Espressif Devkits
 
-Expressif also offers [Devkits](https://www.espressif.com/en/products/devkits) that act as a carrier board for the purpose of quick prototyping
+Espressif also offers [Devkits](https://www.espressif.com/en/products/devkits) that act as a carrier board for the purpose of quick prototyping
 
 ### Kit selection
 
@@ -44,13 +44,13 @@ The creator of this kit is a company named [FreeNove](https://freenove.com/) and
 
 This kit features the [ESP32-WROVER-E](https://documentation.espressif.com/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf) module and a large selection of peripheral to experiment with.
 
-This seems to be a clone of [Expreessif's esp32-devkitc devkit](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html)
+This seems to be a clone of [Espressif's esp32-devkitc devkit](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html)
 
 ## Development Environment
 From investigation, there are several methods for setting a valid development environment for the ESP32
 
 ### 1) [The Espressif IDE Plugin](https://docs.espressif.com/projects/espressif-ide/en/latest/downloads.html)
-The Expressif IDE is a fork of Eclipse built specifically for Expressif Products. 
+The Espressif IDE is a fork of Eclipse built specifically for Espressif Products. 
 
 Pros:
 * Specifically built for Espressif products and is the most streamlined method for building projects for the ESP32 as recommended by manufacture.
