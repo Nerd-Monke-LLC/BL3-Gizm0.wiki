@@ -54,7 +54,5 @@ Searching online lead to here: https://esp32.com/viewtopic.php?t=41552
 ** Clean build
 ** Change item in sdk config, save, change back, save
 
-
-
 # Working Branch
 The branch containing working code for this example is found here: https://github.com/Nerd-Monke-LLC/BL3-Gizm0/tree/SerialBluetooth
