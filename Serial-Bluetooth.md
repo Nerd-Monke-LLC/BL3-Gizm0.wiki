@@ -40,5 +40,21 @@ When the example is run, all of the BT setup is completed prior to the main loop
 
 The code has been modified to print RX buffer to serial console and also to the LCD.
 
+### Building
+When building the example, make sure to take note of the changes in the SDKconfig that allow Bluetooth to be enabled and configured correctly. As noted above, the IDE has several options to choose from. To make sure the correct options are enabled, refer to the sdkconfig found in the [SPP example](https://github.com/espressif/esp-idf/blob/v5.5.3/examples/bluetooth/bluedroid/classic_bt/bt_spp_acceptor/sdkconfig.defaults)
+
+### Troubleshooting
+When attempting to build, you may encounter a fatal error:
+
+>fatal error: esp_bt.h
+
+Searching online lead to here: https://esp32.com/viewtopic.php?t=41552
+* Essentially, some suggestions are:
+** Delete old sdk config
+** Clean build
+** Change item in sdk config, save, change back, save
+
+
+
 # Working Branch
 The branch containing working code for this example is found here: https://github.com/Nerd-Monke-LLC/BL3-Gizm0/tree/SerialBluetooth
