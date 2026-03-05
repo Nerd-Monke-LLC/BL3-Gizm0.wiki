@@ -69,8 +69,8 @@ The Freenove example uses pins 13 and 14. However, we are currently connecting t
 | VCC | +5v |
 | GND | GND |
 
-# 
-
+# Working branch
+The branch containing this included code is found here: https://github.com/Nerd-Monke-LLC/BL3-Gizm0/tree/LCD1609
 
 
 
