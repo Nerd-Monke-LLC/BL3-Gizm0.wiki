@@ -49,10 +49,11 @@ When attempting to build, you may encounter a fatal error:
 >fatal error: esp_bt.h
 
 Searching online lead to here: https://esp32.com/viewtopic.php?t=41552
+
 * Essentially, some suggestions are:
-** Delete old sdk config
-** Clean build
-** Change item in sdk config, save, change back, save
+    * Delete old sdk config
+    * Clean build
+    * Change item in sdk config, save, change back, save
 
 # Working Branch
 The branch containing working code for this example is found here: https://github.com/Nerd-Monke-LLC/BL3-Gizm0/tree/SerialBluetooth
